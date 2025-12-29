@@ -49,6 +49,12 @@ drop_email --help
 
 ## Quick Start
 
+- hello world
+```
+drop_email "hello world!"
+```
+
+- python script
 ```python
 import drop_email as de
 import pandas as pd
